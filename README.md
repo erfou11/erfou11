@@ -4,7 +4,7 @@
 
 我用 Python 做 **AI Agent 和后端开发**，也用 PyTorch 研究空间基因表达预测。　[English](./README.en.md)
 
-最近在做多轮对话检索。用户只追问一句“那还能退吗？”，Agent 得记得上文说的是什么，还得找对条款。
+
 
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> 技术栈
 
@@ -17,7 +17,7 @@
 
 <p>
   <img src="./assets/activity-zh.svg" width="390" alt="公开仓库、近一年贡献次数和活跃天数">
-  <img src="./assets/languages-zh.svg" width="390" alt="公开仓库代码语言占比，按字节计算，排除 Fork">
+  <img src="./assets/languages-zh.svg" width="390" alt="">
 </p>
 
 <img src="./assets/snake.svg" width="784" alt="橙色贪吃蛇沿着我的 GitHub 贡献日历吃掉亮格">
