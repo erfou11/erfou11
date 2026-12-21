@@ -4,6 +4,8 @@
 
 我用 Python 做 **AI Agent 和后端开发**，也用 PyTorch 研究空间基因表达预测。　[English](./README.md)
 
+我正在找**后端开发或大模型应用开发方向的实习**。
+
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> 技术栈
 
 <p>
