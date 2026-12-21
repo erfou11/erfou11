@@ -39,14 +39,3 @@ GeneSPT predicts spatial expression patterns for unmeasured genes. I evaluate it
 
 **[Multicore NPU scheduling](https://github.com/erfou11/huaweicup-2026-npu-scheduling)** &nbsp; `Python` `HEFT`<br>
 I compared scheduling strategies across 100 computation graphs to see when the benefits of parallelism outweigh the cost of moving data.
-
-### <img src="./assets/pull-request.svg" width="24" height="24" alt=""> Open source contributions
-
-**[Alibaba OpenGuardrail](https://github.com/alibaba/open-guardrail)** &nbsp; [#109 · Merged](https://github.com/alibaba/open-guardrail/pull/109)<br>
-In [my SQLite example](https://github.com/alibaba/open-guardrail/pull/109#issuecomment-7901356499), a Python handler returns `201` for an order it never saved. I wrote a code review rule to flag handlers that report success after a failed write.
-
-**[marm-memory](https://github.com/Lyellr88/marm-memory)** &nbsp; [5 merged PRs](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11)<br>
-I added Pydantic response models to FastAPI endpoints for logs, indexing jobs, reasoning summaries and notes. The [53 notebook tests](https://github.com/Lyellr88/marm-memory/pull/312) catch changes as small as returning `null` for a field the API used to omit.
-
-**[Datawhale How-Agentic](https://github.com/datawhalechina/how-agentic)** &nbsp; [#17 · Open](https://github.com/datawhalechina/how-agentic/pull/17)<br>
-In the chapter 4 demo, searching for “九溪村” returned a passage with the village name cut off. My patch reads long passages in batches and highlights the full match.
