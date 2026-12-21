@@ -6,6 +6,8 @@ I build **AI agents and backend services** in Python. I also use PyTorch to stud
 
 **Looking for an internship** · Contact me at [erfou11.revise769@slmails.com](mailto:erfou11.revise769@slmails.com)
 
+**[Blog](https://blog.myopensi.top/)** (in Chinese) · [12 requests, one LLM call](https://blog.myopensi.top/du-yong-shang-redis-liao-zen-yao-huan-diao-liao-12-ci-mo-xing) · [BM25 and reranking](https://blog.myopensi.top/bm25-gai-wan-liao-shou-wei-ming-zhong-huan-shi-46-47) · [A ¥190 refund](https://blog.myopensi.top/bi-190-yuan-de-tui-kuan-de-cong-na-shuang-wa-zi-suan-qi)
+
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> Tech stack
 
 <p>

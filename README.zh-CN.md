@@ -6,6 +6,8 @@
 
 **Looking for an internship** · Contact me at [erfou11.revise769@slmails.com](mailto:erfou11.revise769@slmails.com)
 
+**[博客](https://blog.myopensi.top/)** · [12 个请求，只调一次模型](https://blog.myopensi.top/du-yong-shang-redis-liao-zen-yao-huan-diao-liao-12-ci-mo-xing) · [改完 BM25 还是 46/47](https://blog.myopensi.top/bm25-gai-wan-liao-shou-wei-ming-zhong-huan-shi-46-47) · [190 元的退款怎么算](https://blog.myopensi.top/bi-190-yuan-de-tui-kuan-de-cong-na-shuang-wa-zi-suan-qi)
+
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> 技术栈
 
 <p>
