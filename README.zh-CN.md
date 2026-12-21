@@ -4,7 +4,7 @@
 
 我用 Python 做 **AI Agent 和后端开发**，也用 PyTorch 研究空间基因表达预测。　[English](./README.md)
 
-**Looking for an internship**
+**Looking for an internship** · Contact me at [erfou11.revise769@slmails.com](mailto:erfou11.revise769@slmails.com)
 
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> 技术栈
 
