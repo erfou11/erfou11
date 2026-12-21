@@ -4,7 +4,7 @@
 
 I build **AI agents and backend services** in Python. I also use PyTorch to study spatial gene expression. &nbsp; [Chinese version](./README.zh-CN.md)
 
-**Looking for an internship** · Contact me at [novonoon@yeah.net](mailto:novonoon@yeah.net)
+**Looking for an internship**
 
 ### <img src="./assets/terminal.svg" width="24" height="24" alt=""> Tech stack
 
