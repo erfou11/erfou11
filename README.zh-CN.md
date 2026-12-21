@@ -39,3 +39,14 @@
 
 **[NPU 多核调度](https://github.com/erfou11/huaweicup-2026-npu-scheduling)**　`Python` `HEFT`<br>
 用 100 张计算图比较多核调度方案，衡量拆分任务节省的时间和额外的数据搬运成本。
+
+### <img src="./assets/pull-request.svg" width="24" height="24" alt=""> 开源贡献
+
+**[阿里 OpenGuardrail](https://github.com/alibaba/open-guardrail)**　[#109 · 已合并](https://github.com/alibaba/open-guardrail/pull/109)<br>
+[用 SQLite 复现](https://github.com/alibaba/open-guardrail/pull/109#issuecomment-7901356499)时，下单接口返回了 `201`，订单表里却一条记录都没有。我写了一条 Python 代码评审规则，检查写入失败后仍然返回成功的情况。
+
+**[marm-memory](https://github.com/Lyellr88/marm-memory)**　[5 个 PR 已合并](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11)<br>
+为日志、索引任务、推理摘要和笔记等 FastAPI 接口补上 Pydantic 响应模型。我给 6 种笔记操作写了 [53 个测试](https://github.com/Lyellr88/marm-memory/pull/312)。比如，原来省略的字段如果改成返回 `null`，测试就会失败。
+
+**[Datawhale How-Agentic](https://github.com/datawhalechina/how-agentic)**　[#17 · 待评审](https://github.com/datawhalechina/how-agentic/pull/17)<br>
+第 4 章的实验里，搜“九溪村”能找到一段原文，展开时却恰好截掉了村名。我改成分次读取长片段，拼好后再高亮整个命中范围。
