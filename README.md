@@ -1,43 +1,41 @@
-![erfou11 的存档鸦叼着橙色软盘，停在湖边的复古电脑旁](./assets/memory-crow.jpg)
+![erfou11’s crow carrying an orange floppy disk to a lakeside computer](./assets/memory-crow.jpg)
 
-![嗨，我是 erfou11。我在写会查资料的 Agent，也在教它说「查不到」。](./assets/typing-zh.svg)
+![Hi, I’m erfou11. I build AI agents in Python and work on retrieval.](./assets/typing-en.svg)
 
-我用 Python 做 **AI Agent 和后端开发**，也用 PyTorch 研究空间基因表达预测。　[English](./README.en.md)
+I build **AI agents and backend services** in Python. I also use PyTorch to study spatial gene expression. &nbsp; [Chinese version](./README.zh-CN.md)
 
-
-
-### <img src="./assets/terminal.svg" width="24" height="24" alt=""> 技术栈
+### <img src="./assets/terminal.svg" width="24" height="24" alt=""> Tech stack
 
 <p>
-  <img src="./assets/stack-ai.svg" width="390" alt="Python、C++、FastAPI、PyTorch、Qdrant">
-  <img src="./assets/stack-tools.svg" width="390" alt="MySQL、Redis、Docker、Git、pytest">
+  <img src="./assets/stack-ai.svg" width="390" alt="Python, C++, FastAPI, PyTorch, Qdrant">
+  <img src="./assets/stack-tools.svg" width="390" alt="MySQL, Redis, Docker, Git, pytest">
 </p>
 
-### <img src="./assets/chart.svg" width="24" height="24" alt=""> GitHub 统计
+### <img src="./assets/chart.svg" width="24" height="24" alt=""> GitHub stats
 
 <p>
-  <img src="./assets/activity-zh.svg" width="390" alt="公开仓库、近一年贡献次数和活跃天数">
-  <img src="./assets/languages-zh.svg" width="390" alt="">
+  <img src="./assets/activity-en.svg" width="390" alt="GitHub activity over the past year and public repository count">
+  <img src="./assets/languages-en.svg" width="390" alt="">
 </p>
 
-<img src="./assets/snake.svg" width="784" alt="橙色贪吃蛇沿着我的 GitHub 贡献日历吃掉亮格">
+<img src="./assets/snake.svg" width="784" alt="An orange snake following my GitHub contribution calendar">
 
-### <img src="./assets/disk.svg" width="24" height="24" alt=""> 精选项目
+### <img src="./assets/disk.svg" width="24" height="24" alt=""> Selected projects
 
-**[售后 Agent](https://github.com/erfou11/after_sales_agent)**　`RAG` `BM25` `Tool Calling`  
-根据对话查找售后条款并引用规则编号，依据不足时建议转人工。
+**[Customer support agent](https://github.com/erfou11/after_sales_agent)** &nbsp; `RAG` `BM25` `Tool Calling`<br>
+The agent uses conversation history to find and cite the relevant return policy. If it can’t find a clear answer, it suggests contacting a support specialist.
 
 <details>
-<summary>看测试 · 领了赠送的游戏，还能退吗？</summary>
+<summary>Test case · “I’ve already redeemed the game code. Can I still return it?”</summary>
 
-用户只在上一轮提过 VR 头显。[这条测试](https://github.com/erfou11/after_sales_agent/blob/main/tests/test_rag_v3.py#L33-L43)检查 Agent 能否补全商品名、找到对应条款，并在回答中引用它。
+The customer mentions a VR headset in an earlier message but never names it in the follow-up. [This test](https://github.com/erfou11/after_sales_agent/blob/main/tests/test_rag_v3.py#L33-L43) checks whether the agent identifies the headset and cites the right rule.
 
-[检索与回答](https://github.com/erfou11/after_sales_agent/blob/main/app/rag/service.py) · [超时与拒答测试](https://github.com/erfou11/after_sales_agent/blob/main/tests/test_rag_v3.py#L7-L30) · [工具调用](https://github.com/erfou11/after_sales_agent/blob/main/app/llm/tool_loop.py)
+[Retrieval](https://github.com/erfou11/after_sales_agent/blob/main/app/rag/service.py) · [Failure cases](https://github.com/erfou11/after_sales_agent/blob/main/tests/test_rag_v3.py#L7-L30) · [Tool calls](https://github.com/erfou11/after_sales_agent/blob/main/app/llm/tool_loop.py)
 
 </details>
 
-**[GeneSPT](https://github.com/erfou11/GeneSPT)**　`PyTorch` `Docker`  
-预测未测基因在组织中的表达分布，用训练时没见过的基因检验预测效果。
+**[GeneSPT](https://github.com/erfou11/GeneSPT)** &nbsp; `PyTorch` `Docker`<br>
+GeneSPT predicts spatial expression patterns for unmeasured genes. I evaluate it on genes held out from training.
 
-**[NPU 多核调度](https://github.com/erfou11/huaweicup-2026-npu-scheduling)**　`Python` `HEFT`  
-用 100 张计算图比较多核调度方案，衡量拆分任务节省的时间和额外的数据搬运成本。
+**[Multicore NPU scheduling](https://github.com/erfou11/huaweicup-2026-npu-scheduling)** &nbsp; `Python` `HEFT`<br>
+I compared scheduling strategies across 100 computation graphs to see when the benefits of parallelism outweigh the cost of moving data.
