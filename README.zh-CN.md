@@ -1,19 +1,14 @@
-## 你好，我是 erfou11
+## erfou11
 
-南京邮电大学计算机技术硕士在读。
-
-💬 后端开发 · AI Agent · 信息检索<br>
-🛠️ Python · C++
+南京邮电大学计算机技术硕士在读。平时用 Python 写后端，最近在做 Agent 的检索和工具调用。
 
 正在找实习 · [联系我](mailto:erfou11.revise769@slmails.com) · [博客](https://blog.myopensi.top/) · [English](./README.md)
 
 ### 开源贡献
 
-| 项目 | 方向 | 我做的工作 |
-| --- | --- | --- |
-| [蚂蚁 AI Vision](https://github.com/antgroup/ai-vision) | Agent 调用追踪 | 修复 Codex 回放中[提问重复显示](https://github.com/antgroup/ai-vision/pull/488)和[工具调用失败漏计](https://github.com/antgroup/ai-vision/pull/494)的问题。 |
-| [阿里 OpenGuardrail](https://github.com/alibaba/open-guardrail) | 代码评审 | 加了一条 [Python 评审规则](https://github.com/alibaba/open-guardrail/pull/109)，检查写库失败后仍返回成功的代码。 |
-| [marm-memory](https://github.com/Lyellr88/marm-memory) | FastAPI | 补充[接口响应模型](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11)和[笔记接口的 53 项测试](https://github.com/Lyellr88/marm-memory/pull/312)。 |
+- [蚂蚁 AI Vision](https://github.com/antgroup/ai-vision) · 修复了 Codex 回放里的[提问重复显示](https://github.com/antgroup/ai-vision/pull/488)和[工具失败漏计](https://github.com/antgroup/ai-vision/pull/494)。
+- [阿里 OpenGuardrail](https://github.com/alibaba/open-guardrail) · 写了一条 [Python 评审规则](https://github.com/alibaba/open-guardrail/pull/109)，检查写库失败后仍返回成功的代码。
+- [marm-memory](https://github.com/Lyellr88/marm-memory) · 给 FastAPI 接口补了[响应模型](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11)，为笔记接口加了 [53 项测试](https://github.com/Lyellr88/marm-memory/pull/312)。
 
 ### 个人项目
 

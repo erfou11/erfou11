@@ -1,19 +1,15 @@
-## Hi, I'm erfou11
+## erfou11
 
-Master’s student in Computer Technology at Nanjing University of Posts and Telecommunications.
-
-💬 Backend · AI Agents · Information Retrieval<br>
-🛠️ Python · C++
+I’m a master’s student in Computer Technology at Nanjing University of Posts and Telecommunications.
+I write Python backends for AI agents, mostly working on retrieval and tool calling.
 
 Looking for an internship · [Contact](mailto:erfou11.revise769@slmails.com) · [Blog](https://blog.myopensi.top/) · [中文](./README.zh-CN.md)
 
 ### Open source
 
-| Project | Area | What I worked on |
-| --- | --- | --- |
-| [Ant Group AI Vision](https://github.com/antgroup/ai-vision) | Agent traces | Fixed [duplicate prompts](https://github.com/antgroup/ai-vision/pull/488) and [missing tool errors](https://github.com/antgroup/ai-vision/pull/494) in Codex traces. |
-| [Alibaba OpenGuardrail](https://github.com/alibaba/open-guardrail) | Code review | Added a [Python review rule](https://github.com/alibaba/open-guardrail/pull/109) to catch handlers that return success after a failed database write. |
-| [marm-memory](https://github.com/Lyellr88/marm-memory) | FastAPI | Added [response models](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11) and [53 tests for the notebook API](https://github.com/Lyellr88/marm-memory/pull/312). |
+- [Ant Group AI Vision](https://github.com/antgroup/ai-vision) · Fixed [duplicate prompts](https://github.com/antgroup/ai-vision/pull/488) and [missing tool errors](https://github.com/antgroup/ai-vision/pull/494) in Codex traces.
+- [Alibaba OpenGuardrail](https://github.com/alibaba/open-guardrail) · Wrote a [Python review rule](https://github.com/alibaba/open-guardrail/pull/109) to catch handlers that report success after a failed database write.
+- [marm-memory](https://github.com/Lyellr88/marm-memory) · Added [FastAPI response models](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11) and [53 tests for the notebook API](https://github.com/Lyellr88/marm-memory/pull/312).
 
 ### Projects
 
