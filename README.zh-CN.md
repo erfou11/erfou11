@@ -6,9 +6,14 @@
 
 ### 开源贡献
 
-- [蚂蚁 AI Vision](https://github.com/antgroup/ai-vision) · 修复了 Codex 回放里的[提问重复显示](https://github.com/antgroup/ai-vision/pull/488)和[工具失败漏计](https://github.com/antgroup/ai-vision/pull/494)。
+- [蚂蚁 AI Vision](https://github.com/antgroup/ai-vision) · [定价概览](https://github.com/antgroup/ai-vision/pull/654)里，检查 64 个模型的嵌套调用时，全量扫描从 65 次减到 1 次。还修复了 Codex 回放里的[提问重复显示](https://github.com/antgroup/ai-vision/pull/488)和[工具失败漏计](https://github.com/antgroup/ai-vision/pull/494)。
+- [腾讯 WeKnora](https://github.com/Tencent/WeKnora) · 给 `read_document` 的文本结果补上了 [`next_offset`](https://github.com/Tencent/WeKnora/pull/7308)，只读文本的 MCP 客户端也能翻页了。
+- [腾讯 Cherry Markdown](https://github.com/Tencent/cherry-markdown) · 在 Chrome 里开启 `keepCursor`，给 1,600 行笔记[批量加待办标记](https://github.com/Tencent/cherry-markdown/pull/2103)的耗时中位数从 438 ms 降到 69 ms。
+- [阿里 MNN](https://github.com/alibaba/MNN) · 修正了 CPU 版 `GridSample` 在[反射填充模式](https://github.com/alibaba/MNN/pull/5425)下的采样坐标。
 - [阿里 OpenGuardrail](https://github.com/alibaba/open-guardrail) · 写了一条 [Python 评审规则](https://github.com/alibaba/open-guardrail/pull/109)，检查写库失败后仍返回成功的代码。
 - [marm-memory](https://github.com/Lyellr88/marm-memory) · 给 FastAPI 接口补了[响应模型](https://github.com/Lyellr88/marm-memory/pulls?q=is%3Apr+is%3Amerged+author%3Aerfou11)，为笔记接口加了 [53 项测试](https://github.com/Lyellr88/marm-memory/pull/312)。
+
+[查看全部已合并的 PR](https://github.com/search?q=author%3Aerfou11+is%3Apr+is%3Amerged+-user%3Aerfou11&type=pullrequests)
 
 ### 个人项目
 
