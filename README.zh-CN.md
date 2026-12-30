@@ -21,11 +21,6 @@
 - [GeneSPT](https://github.com/erfou11/GeneSPT) · 预测未测基因在组织中的表达分布。
 - [NPU 多核调度](https://github.com/erfou11/huaweicup-2026-npu-scheduling) · 用 100 张计算图比较多核调度方案。
 
-<details>
-<summary>博客文章</summary>
+### 博客
 
-- [12 个请求，只调一次模型](https://blog.myopensi.top/du-yong-shang-redis-liao-zen-yao-huan-diao-liao-12-ci-mo-xing)
-- [改完 BM25 还是 46/47](https://blog.myopensi.top/bm25-gai-wan-liao-shou-wei-ming-zhong-huan-shi-46-47)
-- [190 元的退款怎么算](https://blog.myopensi.top/bi-190-yuan-de-tui-kuan-de-cong-na-shuang-wa-zi-suan-qi)
-
-</details>
+[上下文压缩(Compaction)](https://blog.myopensi.top/shang-xia-wen-ya-suo-compaction) · [小乐的blog](https://blog.myopensi.top/opensi)（欢迎页）

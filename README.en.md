@@ -22,11 +22,6 @@ Looking for an internship · [Contact](mailto:erfou11.revise769@slmails.com) · 
 - [GeneSPT](https://github.com/erfou11/GeneSPT) · Predicts spatial expression patterns for unmeasured genes.
 - [NPU scheduling](https://github.com/erfou11/huaweicup-2026-npu-scheduling) · Compares multicore scheduling strategies across 100 computation graphs.
 
-<details>
-<summary>Blog posts in Chinese</summary>
+### Blog
 
-- [12 requests, one LLM call](https://blog.myopensi.top/du-yong-shang-redis-liao-zen-yao-huan-diao-liao-12-ci-mo-xing)
-- [BM25 and reranking](https://blog.myopensi.top/bm25-gai-wan-liao-shou-wei-ming-zhong-huan-shi-46-47)
-- [A ¥190 refund](https://blog.myopensi.top/bi-190-yuan-de-tui-kuan-de-cong-na-shuang-wa-zi-suan-qi)
-
-</details>
+[Context compaction](https://blog.myopensi.top/shang-xia-wen-ya-suo-compaction) (in Chinese) · [Welcome to my blog](https://blog.myopensi.top/opensi)
